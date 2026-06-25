@@ -1,0 +1,5 @@
+dist/
+build/
+DerivedData/
+.DS_Store
+*.xcresult

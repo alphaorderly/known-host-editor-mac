@@ -1,0 +1,478 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000010000000000000001 /* KnownHostEditorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000101 /* KnownHostEditorApp.swift */; };
+		1A0000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000102 /* ContentView.swift */; };
+		1A0000010000000000000003 /* KnownHostEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000103 /* KnownHostEntry.swift */; };
+		1A0000010000000000000004 /* KnownHostsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000104 /* KnownHostsParser.swift */; };
+		1A0000010000000000000005 /* KnownHostsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000105 /* KnownHostsStore.swift */; };
+		1A0000010000000000000006 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000106 /* DetailView.swift */; };
+		1A0000010000000000000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000107 /* Assets.xcassets */; };
+		1A0000010000000000000008 /* KnownHostEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000103 /* KnownHostEntry.swift */; };
+		1A0000010000000000000009 /* KnownHostsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000104 /* KnownHostsParser.swift */; };
+		1A000001000000000000000A /* KnownHostsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000105 /* KnownHostsStore.swift */; };
+		1A000001000000000000000B /* KnownHostsParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000201 /* KnownHostsParserTests.swift */; };
+		1A000001000000000000000C /* KnownHostsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000010000000000000202 /* KnownHostsStoreTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A0000010000000000000301 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000010000000000000401 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A0000010000000000000501;
+			remoteInfo = KnownHostEditor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1A0000010000000000000101 /* KnownHostEditorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostEditorApp.swift; sourceTree = "<group>"; };
+		1A0000010000000000000102 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1A0000010000000000000103 /* KnownHostEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostEntry.swift; sourceTree = "<group>"; };
+		1A0000010000000000000104 /* KnownHostsParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostsParser.swift; sourceTree = "<group>"; };
+		1A0000010000000000000105 /* KnownHostsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostsStore.swift; sourceTree = "<group>"; };
+		1A0000010000000000000106 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		1A0000010000000000000107 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A0000010000000000000108 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000010000000000000201 /* KnownHostsParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostsParserTests.swift; sourceTree = "<group>"; };
+		1A0000010000000000000202 /* KnownHostsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnownHostsStoreTests.swift; sourceTree = "<group>"; };
+		1A0000010000000000000203 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A0000010000000000000601 /* KnownHostEditor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KnownHostEditor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000010000000000000602 /* KnownHostEditorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KnownHostEditorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000010000000000000701 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A0000010000000000000702 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000010000000000000801 = {
+			isa = PBXGroup;
+			children = (
+				1A0000010000000000000802 /* KnownHostEditor */,
+				1A0000010000000000000803 /* KnownHostEditorTests */,
+				1A0000010000000000000804 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000010000000000000802 /* KnownHostEditor */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000010000000000000101 /* KnownHostEditorApp.swift */,
+				1A0000010000000000000102 /* ContentView.swift */,
+				1A0000010000000000000106 /* DetailView.swift */,
+				1A0000010000000000000103 /* KnownHostEntry.swift */,
+				1A0000010000000000000104 /* KnownHostsParser.swift */,
+				1A0000010000000000000105 /* KnownHostsStore.swift */,
+				1A0000010000000000000107 /* Assets.xcassets */,
+				1A0000010000000000000108 /* Info.plist */,
+			);
+			path = KnownHostEditor;
+			sourceTree = "<group>";
+		};
+		1A0000010000000000000803 /* KnownHostEditorTests */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000010000000000000201 /* KnownHostsParserTests.swift */,
+				1A0000010000000000000202 /* KnownHostsStoreTests.swift */,
+				1A0000010000000000000203 /* Info.plist */,
+			);
+			path = KnownHostEditorTests;
+			sourceTree = "<group>";
+		};
+		1A0000010000000000000804 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000010000000000000601 /* KnownHostEditor.app */,
+				1A0000010000000000000602 /* KnownHostEditorTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000010000000000000501 /* KnownHostEditor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000010000000000000903 /* Build configuration list for PBXNativeTarget "KnownHostEditor" */;
+			buildPhases = (
+				1A0000010000000000000A01 /* Sources */,
+				1A0000010000000000000701 /* Frameworks */,
+				1A0000010000000000000A02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KnownHostEditor;
+			productName = KnownHostEditor;
+			productReference = 1A0000010000000000000601 /* KnownHostEditor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1A0000010000000000000502 /* KnownHostEditorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000010000000000000904 /* Build configuration list for PBXNativeTarget "KnownHostEditorTests" */;
+			buildPhases = (
+				1A0000010000000000000A03 /* Sources */,
+				1A0000010000000000000702 /* Frameworks */,
+				1A0000010000000000000A04 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1A0000010000000000000B01 /* PBXTargetDependency */,
+			);
+			name = KnownHostEditorTests;
+			productName = KnownHostEditorTests;
+			productReference = 1A0000010000000000000602 /* KnownHostEditorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000010000000000000401 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					1A0000010000000000000501 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					1A0000010000000000000502 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 1A0000010000000000000501;
+					};
+				};
+			};
+			buildConfigurationList = 1A0000010000000000000901 /* Build configuration list for PBXProject "KnownHostEditor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000010000000000000801;
+			productRefGroup = 1A0000010000000000000804 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000010000000000000501 /* KnownHostEditor */,
+				1A0000010000000000000502 /* KnownHostEditorTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000010000000000000A02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000010000000000000007 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A0000010000000000000A04 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000010000000000000A01 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000010000000000000001 /* KnownHostEditorApp.swift in Sources */,
+				1A0000010000000000000002 /* ContentView.swift in Sources */,
+				1A0000010000000000000006 /* DetailView.swift in Sources */,
+				1A0000010000000000000003 /* KnownHostEntry.swift in Sources */,
+				1A0000010000000000000004 /* KnownHostsParser.swift in Sources */,
+				1A0000010000000000000005 /* KnownHostsStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A0000010000000000000A03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000010000000000000008 /* KnownHostEntry.swift in Sources */,
+				1A0000010000000000000009 /* KnownHostsParser.swift in Sources */,
+				1A000001000000000000000A /* KnownHostsStore.swift in Sources */,
+				1A000001000000000000000B /* KnownHostsParserTests.swift in Sources */,
+				1A000001000000000000000C /* KnownHostsStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1A0000010000000000000B01 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1A0000010000000000000501 /* KnownHostEditor */;
+			targetProxy = 1A0000010000000000000301 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000010000000000000905 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A0000010000000000000906 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		1A0000010000000000000907 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KnownHostEditor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sangsang.KnownHostEditor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1A0000010000000000000908 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KnownHostEditor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sangsang.KnownHostEditor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		1A0000010000000000000909 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KnownHostEditorTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sangsang.KnownHostEditorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KnownHostEditor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KnownHostEditor";
+			};
+			name = Debug;
+		};
+		1A000001000000000000090A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KnownHostEditorTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sangsang.KnownHostEditorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KnownHostEditor.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KnownHostEditor";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000010000000000000901 /* Build configuration list for PBXProject "KnownHostEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000010000000000000905 /* Debug */,
+				1A0000010000000000000906 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000010000000000000903 /* Build configuration list for PBXNativeTarget "KnownHostEditor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000010000000000000907 /* Debug */,
+				1A0000010000000000000908 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000010000000000000904 /* Build configuration list for PBXNativeTarget "KnownHostEditorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000010000000000000909 /* Debug */,
+				1A000001000000000000090A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000010000000000000401 /* Project object */;
+}
